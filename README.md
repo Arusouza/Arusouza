@@ -11,12 +11,12 @@ My long-term goal is to transition from data into Artificial Intelligence resear
 ## Currently learning
 
 - Artificial Intelligence and Machine Learning fundamentals
-- How scientific research works (first mini-experiments coming soon)
+- How scientific research works 
 - 🇺🇸 English, every day
 
 ## Tools I work with
 
-`Python` · `SQL` · `BigQuery` · `Git & GitHub` · `Linux`
+`Python` · `SQL` · `BigQuery` · `Git & GitHub` 
 
 ## Interests
 
