@@ -1,115 +1,23 @@
+# Hi, I'm Aruanã 👋
 
-# 👋 Olá, eu sou o Aruanã Souza
+Computer Science student at **Unisul** and **Data Intelligence intern at ACIF**, the business association of Florianópolis, Brazil.
 
-- Estudante de Ciência da Computação na UNISUL.
+I extract and process data to support internal teams in decision-making, working directly with **BigQuery** and **Python automations** to make data workflows faster and more reliable.
 
-Atualmente atuo como estagiário de Infraestrutura de TI, desenvolvendo experiência prática em suporte, redes e automação.
+## Where I'm heading
 
-Tenho interesse em:
+My long-term goal is to transition from data into **Artificial Intelligence research and automation**. I'm currently preparing for undergraduate research and, eventually, a master's degree in Computer Science — while studying English daily and following AI research closely.
 
--  Desenvolvimento com Python;
--  Desenvolvimento com Java;
--  Área de Dados;
--  Automação de processos;
--  Qualidade de Software (QA).
+## Currently learning
 
-Além disso, estou construindo a **Artech**, projeto voltado ao desenvolvimento de soluções digitais para pequenos negócios.
+- 🤖 Artificial Intelligence and Machine Learning fundamentals
+- 🔬 How scientific research works (first mini-experiments coming soon)
+- 🇺🇸 English, every day
 
- Ferramentas:
+## Tools I work with
 
-- Python
-- Java
-- HTML / CSS
-- Git & GitHub
-- Linux
-- Redes
+`Python` · `SQL` · `BigQuery` · `Git & GitHub` · `Linux`
 
-<p align="left">
-    <a href="https://www.youtube.com/@Aru_dev?sub_confirmation=1">P
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCe29WXySuhxDvHji1Jm0Xmg?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@Aru_dev">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCe29WXySuhxDvHji1Jm0Xmg?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
-    </a> 
-    <a href="https://github.com/aruanaestudante?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/aruanaestudante?tab=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/aruanaestudante?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/aruanaestudante?tab=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+## Interests
 
----
-
-### 🤖 Linguagens e Tecnologias
-
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-
-<br/>
-
-
+Artificial Intelligence · Machine Learning · Automation · How intelligent systems learn
