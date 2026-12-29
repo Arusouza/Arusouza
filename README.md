@@ -8,7 +8,7 @@ I'm a Computer Science undergraduate at Unisul (distance learning), currently bu
 
 My long-term goal is to move from data into Artificial Intelligence research and automation. I'm preparing for undergraduate research and, eventually, a master's degree in Computer Science, while studying English daily and following AI research closely.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arusouza) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AruanaSouzasil1) [![CV](https://img.shields.io/badge/CV-009900?style=flat)](https://github.com/Arusouza/Arusouza/blob/main/CV.md)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arusouza) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AruanaSouzasil1) [![CV](https://img.shields.io/badge/CV-009900?style=flat)](https://github.com/Arusouza/Arusouza/blob/main/CV.pdf)
 
 ## Selected projects
 
