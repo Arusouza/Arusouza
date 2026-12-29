@@ -1,23 +1,23 @@
-# Hi, I'm Aruanã 👋
+**ACIF — Data Intelligence**
 
-Computer Science student at **Unisul** and **Data Intelligence intern at ACIF**, the business association of Florianópolis, Brazil.
+I'm a Data Intelligence intern at ACIF, the business association of Florianópolis, Brazil.
 
-I extract and process data to support internal teams in decision-making, working directly with **BigQuery** and **Python automations** to make data workflows faster and more reliable.
+I extract and process data to support internal teams in decision-making, working directly with BigQuery and Python automations to make data workflows faster and more reliable.
 
-## Where I'm heading
+I'm a Computer Science undergraduate at Unisul (distance learning), currently building a strong foundation in logic, programming, mathematics, and statistics.
 
-My long-term goal is to transition from data into **Artificial Intelligence research and automation**. I'm currently preparing for undergraduate research and, eventually, a master's degree in Computer Science — while studying English daily and following AI research closely.
+My long-term goal is to move from data into Artificial Intelligence research and automation. I'm preparing for undergraduate research and, eventually, a master's degree in Computer Science, while studying English daily and following AI research closely.
 
-## Currently learning
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arusouza) [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/AruanaSouzasil1) [![CV](https://img.shields.io/badge/CV-009900?style=flat)](https://github.com/Arusouza/Arusouza/blob/main/CV.md)
 
-- 🤖 Artificial Intelligence and Machine Learning fundamentals
-- 🔬 How scientific research works (first mini-experiments coming soon)
-- 🇺🇸 English, every day
+## Selected projects
 
-## Tools I work with
+Mini research projects in preparation. The first ones will be published here as they are completed.
 
-`Python` · `SQL` · `BigQuery` · `Git & GitHub` · `Linux`
+## More about me
 
-## Interests
+Originally, I am from Florianópolis, Brazil, where I currently live and work.
 
-Artificial Intelligence · Machine Learning · Automation · How intelligent systems learn
+Tools I work with: Python, SQL, BigQuery, Git & GitHub, Linux.
+
+Interests: Artificial Intelligence, Machine Learning, automation, and how intelligent systems learn.
